@@ -1,0 +1,6 @@
+nome;qtd;valor;total
+Latte;4;15.9;63.6;
+Expresso;2;10.9;21.8;
+Mocha;0;18.9;0.0;
+qtd_total;total_vendido
+6;85.4
